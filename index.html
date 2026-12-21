@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amenu Melkamu — Full-Stack & Mobile Developer</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Header -->
+  <header class="top-bar">
+    <div class="brand">
+      <img src="image/profile.jpg/image.png" alt="Profile Avatar" class="mini-avatar" />
+      <span class="brand-name">Amenu</span>
+      <span class="status-badge">online · say hi</span>
+    </div>
+
+    <div class="top-actions">
+      <div class="live-clock">
+        <span class="dot"></span>
+        <span>Addis</span>
+        <span id="addis-time">--:--</span>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">☾</button>
+      <a href="#talk" class="cta-pill">Say hello <span>↗</span></a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="hero-container">
+    <div class="portrait-wrapper">
+      <div class="corner top-left"></div>
+      <div class="corner bottom-right"></div>
+      <img src="image/profile.jpg/image.png" alt="Amenu Melkamu" class="hero-portrait" />
+    </div>
+
+    <div class="portrait-caption">
+      <span>AMENU MELKAMU</span>
+      <span>ETHIOPIA</span>
+    </div>
+
+    <p class="availability-line">
+      FULL-STACK · MOBILE · AI 
+      <span class="availability-highlight">● INTERNSHIPS, FREELANCE & REMOTE — FROM ETHIOPIA</span>
+    </p>
+
+    <h1 class="hero-title">
+      Amenu Melkamu
+      <span class="hero-subtitle">Full-Stack & Mobile Developer.</span>
+    </h1>
+  </main>
+
+  <!-- 01 WORK: Selected Projects & Case Studies -->
+  <section id="work" class="section-container">
+    <div class="section-header">
+      <span>01 / SELECTED WORK</span>
+      <span class="scroll-hint">FILTER BY STACK ↓</span>
+    </div>
+
+    <!-- Category Filter Pills -->
+    <div class="filter-bar">
+      <button class="filter-pill active" data-filter="all">ALL<sup>03</sup></button>
+      <button class="filter-pill" data-filter="web">WEB<sup>03</sup></button>
+      <button class="filter-pill" data-filter="mobile">MOBILE<sup>01</sup></button>
+      <button class="filter-pill" data-filter="edtech">EDTECH<sup>02</sup></button>
+    </div>
+
+    <!-- Project 1: Ethio-Prep Online -->
+    <article class="project-card" data-category="web edtech">
+      <img src="images/ethioprep.png" alt="Ethio-Prep Online Screenshot" class="project-preview" />
+      <div class="project-info">
+        <div class="project-meta-top">
+          <span>01 / EDTECH PLATFORM</span>
+          <span>LAUNCH · 2026</span>
+        </div>
+        <h2 class="project-title">Ethio-Prep Online</h2>
+        <p class="project-desc">
+          An interactive exam preparation platform built to help Ethiopian students practice national exams with instant scoring and structured study modules.
+        </p>
+
+        <!-- Case Study Feature Strips -->
+        <div class="feature-list">
+          <div class="feature-strip"><strong>Solution:</strong> Fast, lightweight web architecture optimized for low-bandwidth mobile connections.</div>
+          <div class="feature-strip"><strong>Key Features:</strong> Timed mock exams, instant answer explanations, and subject-wise progress tracking.</div>
+          <div class="feature-strip"><strong>Stack:</strong> HTML5, CSS3, JavaScript, PHP &amp; MySQL.</div>
+        </div>
+
+        <div class="project-footer">
+          <span>Role: Full-Stack Developer</span>
+          <a href="https://github.com" target="_blank" class="project-link">View on GitHub ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 2: Tech Terms -->
+    <article class="project-card" data-category="web mobile edtech">
+      <img src="images/techterms.png" alt="Tech Terms Trilingual Dictionary Screenshot" class="project-preview" />
+      <div class="project-info">
+        <div class="project-meta-top">
+          <span>02 / TRILINGUAL DICTIONARY</span>
+          <span>LAUNCH · 2026</span>
+        </div>
+        <h2 class="project-title">Tech Terms (Afaan Oromoo · Amharic · English)</h2>
+        <p class="project-desc">
+          A trilingual software and computer science glossary translating modern programming concepts into Afaan Oromoo, Amharic, and English.
+        </p>
+
+        <div class="feature-list">
+          <div class="feature-strip"><strong>Solution:</strong> Bridges the language gap for local developers and students learning computer science.</div>
+          <div class="feature-strip"><strong>Key Features:</strong> Instant multi-language search, clear developer definitions, and mobile-first layout.</div>
+          <div class="feature-strip"><strong>Stack:</strong> HTML5, CSS3, JavaScript &amp; JSON Data Store.</div>
+        </div>
+
+        <div class="project-footer">
+          <span>Role: Creator &amp; Frontend Developer</span>
+          <a href="https://github.com" target="_blank" class="project-link">View on GitHub ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 3: Exam-Ready Portfolio -->
+    <article class="project-card" data-category="web">
+      <img src="images/portfolio.png" alt="Exam-Ready Portfolio Screenshot" class="project-preview" />
+      <div class="project-info">
+        <div class="project-meta-top">
+          <span>03 / DEVELOPER SYSTEM</span>
+          <span>LAUNCH · 2026</span>
+        </div>
+        <h2 class="project-title">Exam-Ready Portfolio</h2>
+        <p class="project-desc">
+          A clean, zero-dependency editorial portfolio system engineered for high readability, dark mode support, and fast deployment.
+        </p>
+
+        <div class="feature-list">
+          <div class="feature-strip"><strong>Key Features:</strong> Live Addis Ababa timezone clock, theme persistence, and interactive category filtering.</div>
+          <div class="feature-strip"><strong>Stack:</strong> Semantic HTML, Custom CSS Variables &amp; Vanilla JavaScript.</div>
+        </div>
+
+        <div class="project-footer">
+          <span>Role: Design &amp; Engineering</span>
+          <a href="https://github.com" target="_blank" class="project-link">View on GitHub ↗</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 02 PLAY: Experiments & Open Source -->
+  <section id="play" class="section-container">
+    <div class="section-header">
+      <span>02 / PLAY &amp; EXPERIMENTS</span>
+      <span>SANDBOX</span>
+    </div>
+    <div class="feature-list">
+      <div class="feature-strip"><strong>UI Engineering:</strong> Exploring minimalist editorial grids, micro-interactions, and accessible dark themes.</div>
+      <div class="feature-strip"><strong>Mobile Prototypes:</strong> Building offline-first study utilities and responsive web apps for students.</div>
+    </div>
+  </section>
+
+  <!-- 03 ABOUT: Bio & Core Skills -->
+  <section id="about" class="section-container">
+    <div class="section-header">
+      <span>03 / ABOUT</span>
+      <span>BASED IN ETHIOPIA</span>
+    </div>
+    <div class="project-card">
+      <div class="project-info">
+        <h2 class="project-title">Building practical web &amp; mobile software for real users.</h2>
+        <p class="project-desc">
+          I am Amenu Melkamu, a Full-Stack and Mobile Developer from Ethiopia focused on creating fast, accessible digital products—from national exam prep tools to local-language tech resources.
+        </p>
+        <div class="feature-list">
+          <div class="feature-strip"><strong>Frontend &amp; Mobile:</strong> HTML5, CSS3, JavaScript (ES6+), React, Responsive UI Design.</div>
+          <div class="feature-strip"><strong>Backend &amp; Tools:</strong> PHP, MySQL, REST APIs, Git, GitHub, Cloudflare Pages &amp; Vercel.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 AWARDS / HIGHLIGHTS -->
+  <section id="awards" class="section-container">
+    <div class="section-header">
+      <span>04 / MILESTONES &amp; FOCUS</span>
+      <span>2025 — 2026</span>
+    </div>
+    <div class="feature-list">
+      <div class="feature-strip"><strong>Open Source Builder:</strong> Publishing educational platforms and trilingual developer tools on GitHub (amenuamo-jpg).</div>
+      <div class="feature-strip"><strong>Available for Opportunities:</strong> Open to software engineering internships, freelance builds, and remote roles.</div>
+    </div>
+  </section>
+
+  <!-- 05 TALK: Contact Section -->
+  <section id="talk" class="section-container">
+    <div class="section-header">
+      <span>05 / SAY HELLO</span>
+      <span>LET'S BUILD TOGETHER</span>
+    </div>
+    <div class="project-card">
+      <div class="project-info">
+        <h2 class="project-title">Have a project, internship, or role in mind?</h2>
+        <p class="project-desc">
+          Reach out directly via email or explore my repositories on GitHub.
+        </p>
+        <div class="feature-list">
+          <div class="feature-strip"><strong>GitHub:</strong> <a href="https://github.com" target="_blank" class="project-link">github.com ↗</a></div>
+           <div class="feature-strip"><strong>Email:</strong> <a href="mailto:amenuamo@gmail.com" class="project-link">amenuamo@gmail.com ↗</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Floating Navigation Dock -->
+  <nav class="bottom-nav">
+    <a href="#work" class="nav-item active">
+      <span class="nav-num">01</span>
+      <span class="nav-label">Work</span>
+    </a>
+    <a href="#play" class="nav-item">
+      <span class="nav-num">02</span>
+      <span class="nav-label">Play</span>
+    </a>
+    <a href="#about" class="nav-item">
+      <span class="nav-num">03</span>
+      <span class="nav-label">About</span>
+    </a>
+    <a href="#awards" class="nav-item">
+      <span class="nav-num">04</span>
+      <span class="nav-label">Awards</span>
+    </a>
+    <a href="#talk" class="nav-item">
+      <span class="nav-num">05</span>
+      <span class="nav-label">Talk</span>
+    </a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
